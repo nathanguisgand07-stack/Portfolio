@@ -1,0 +1,12 @@
+html { scroll-behavior: smooth; }
+body { background:#030712; color:#f3f4f6; font-family:'Inter',system-ui,sans-serif; }
+.glass { background:rgba(255,255,255,.03); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,.1); }
+.gradient-text { background:linear-gradient(90deg,#60a5fa,#a78bfa); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+.chip { padding:.4rem 1rem; border-radius:9999px; font-size:.85rem; border:1px solid rgba(255,255,255,.12); color:#9ca3af; transition:.2s; cursor:pointer; }
+.chip:hover { color:#fff; border-color:rgba(255,255,255,.3); }
+.chip.active { background:#2563eb; border-color:#2563eb; color:#fff; }
+.ring-fg { transition:stroke-dashoffset 1.1s cubic-bezier(.2,.8,.2,1); }
+.tag { font-size:.7rem; padding:.15rem .6rem; border-radius:9999px; background:rgba(96,165,250,.12); color:#93c5fd; }
+.hide { display:none !important; }
+a:focus-visible, button:focus-visible { outline:2px solid #60a5fa; outline-offset:3px; }
+@media (prefers-reduced-motion:reduce){ .ring-fg{transition:none} html{scroll-behavior:auto} }

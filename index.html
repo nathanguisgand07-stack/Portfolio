@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nathan Guisgand | Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="fixed top-0 w-full z-50 glass py-4">
+  <div class="max-w-5xl mx-auto px-6 flex justify-between items-center">
+    <span class="text-xl font-bold gradient-text">Nathan Guisgand</span>
+    <div class="flex items-center gap-8">
+      <div class="space-x-8 text-sm font-medium hidden md:flex">
+        <a href="#propos" class="hover:text-blue-400 transition" data-i18n="nav_about"></a>
+        <a href="#competences" class="hover:text-blue-400 transition" data-i18n="nav_skills"></a>
+        <a href="#parcours" class="hover:text-blue-400 transition" data-i18n="nav_path"></a>
+        <a href="#projets" class="hover:text-blue-400 transition" data-i18n="nav_projects"></a>
+        <a href="#contact" class="hover:text-blue-400 transition" data-i18n="nav_contact"></a>
+      </div>
+      <div class="flex glass rounded-full p-1 text-xs font-bold" role="group" aria-label="Langue">
+        <button id="lang-fr" class="px-3 py-1 rounded-full" onclick="setLang('fr')">FR</button>
+        <button id="lang-en" class="px-3 py-1 rounded-full" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO (ta première page, conservée) -->
+<section class="min-h-screen flex flex-col md:flex-row justify-center items-center gap-10 px-6 pt-20 max-w-6xl mx-auto">
+  <div class="relative group">
+    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+    <img src="image.png" alt="Nathan Guisgand" class="relative w-48 h-48 md:w-64 md:h-64 rounded-full object-cover border-2 border-white/10 shadow-2xl">
+  </div>
+  <div class="text-center md:text-left">
+    <h1 class="text-5xl md:text-7xl font-extrabold mb-4">Nathan <span class="gradient-text">Guisgand</span></h1>
+    <p class="text-xl text-gray-400 max-w-2xl mb-8" data-i18n-html="hero_sub"></p>
+    <div class="flex gap-4 justify-center md:justify-start">
+      <a href="#contact" class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-full font-bold transition" data-i18n="hero_cta"></a>
+      <a href="mailto:nathanguisgand.pro@gmail.com" class="glass px-8 py-3 rounded-full font-bold hover:bg-white/10 transition">Email</a>
+    </div>
+  </div>
+</section>
+
+<section id="propos" class="max-w-5xl mx-auto px-6 py-24">
+  <h2 class="text-3xl font-bold mb-12" data-i18n="about_title"></h2>
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+    <div class="space-y-6 text-gray-300 leading-relaxed">
+      <p data-i18n="about_text"></p>
+      <div class="grid grid-cols-2 gap-4" id="traits"></div>
+    </div>
+    <div class="glass p-8 rounded-2xl space-y-4 border-l-4 border-blue-500">
+      <h3 class="font-bold text-xl" data-i18n="profile_title"></h3>
+      <ul class="space-y-2 text-sm" id="profile"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="competences" class="max-w-5xl mx-auto px-6 py-24">
+  <h2 class="text-3xl font-bold mb-8" data-i18n="skills_title"></h2>
+  <div class="flex flex-wrap gap-2 mb-10" id="skill-filters"></div>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6" id="skills"></div>
+</section>
+
+<section id="parcours" class="max-w-5xl mx-auto px-6 py-24">
+  <h2 class="text-3xl font-bold mb-8" data-i18n="path_title"></h2>
+  <div class="flex flex-wrap gap-2 mb-10" id="path-filters"></div>
+  <div class="space-y-10" id="path"></div>
+</section>
+
+<section id="projets" class="max-w-5xl mx-auto px-6 py-24">
+  <h2 class="text-3xl font-bold mb-8" data-i18n="projects_title"></h2>
+  <div class="flex flex-wrap gap-2 mb-10" id="project-filters"></div>
+  <div class="grid md:grid-cols-2 gap-6" id="projects"></div>
+  <p id="projects-empty" class="hide text-gray-500" data-i18n="projects_empty"></p>
+</section>
+
+<section id="contact" class="max-w-3xl mx-auto px-6 py-24 text-center">
+  <h2 class="text-4xl font-bold mb-6 italic" data-i18n="contact_title"></h2>
+  <p class="text-gray-400 mb-10" data-i18n="contact_text"></p>
+  <div class="flex flex-wrap justify-center gap-6">
+    <a href="mailto:nathanguisgand.pro@gmail.com" class="flex items-center gap-2 glass px-6 py-3 rounded-xl hover:text-blue-400 transition"><i class="fas fa-envelope"></i> nathanguisgand.pro@gmail.com</a>
+    <a href="tel:0619601978" class="flex items-center gap-2 glass px-6 py-3 rounded-xl hover:text-blue-400 transition"><i class="fas fa-phone"></i> 06 19 60 19 78</a>
+    <a href="https://www.linkedin.com/in/nathan-guisgand-25339139a" target="_blank" rel="noopener" class="flex items-center gap-2 glass px-6 py-3 rounded-xl hover:text-blue-400 transition"><i class="fab fa-linkedin"></i> LinkedIn</a>
+  </div>
+</section>
+
+<footer class="py-12 border-t border-white/5 text-center text-gray-600 text-sm">
+  <p data-i18n="footer"></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
